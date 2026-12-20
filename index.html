@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; frame-src https://www.youtube-nocookie.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#0e0e0e">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Traki</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/192.png">
+<link rel="apple-touch-icon" href="icons/apple-180.png">
+<link rel="stylesheet" href="css/app.css">
+<script type="module" src="js/ui/main.js"></script>
+</head>
+<body>
+<main class="phone">
+  <div class="views">
+    <section class="view" id="workout" aria-label="Workout"></section>
+    <section class="view plan" id="plan" aria-label="Plan"></section>
+    <section class="view" id="nutrition" aria-label="Nutrition"></section>
+    <section class="view" id="progress" aria-label="Progress"></section>
+    <section class="view" id="form" aria-label="Form"></section>
+    <section class="view" id="profile" aria-label="Profile"></section>
+  </div>
+  <nav id="tabs" aria-label="Main"><i></i></nav>
+  <section class="sheet" id="sheet" aria-label="Exercises" inert></section>
+  <section class="ob out" id="setup" aria-label="Setup" inert></section>
+  <canvas id="sparks" aria-hidden="true"></canvas>
+</main>
+</body>
+</html>
