@@ -1,7 +1,8 @@
 /* Ported from the approved mockup. Two colors, one easing, one layout for every phone. */
 :root{--st:env(safe-area-inset-top,0px);--sb:env(safe-area-inset-bottom,0px);--sl:env(safe-area-inset-left,0px);--sr:env(safe-area-inset-right,0px);--bg:#0e0e0e;--ink:#ecebe7;--mute:#9b9a95;--line:#5f5e5a;--soft:cubic-bezier(.22,.8,.24,1)}
 *{box-sizing:border-box;margin:0}
-body{background:#1c1c1b;color:var(--ink);font:400 16px/1.4 system-ui,-apple-system,'Segoe UI',sans-serif;min-height:100vh;display:grid;place-items:center;-webkit-font-smoothing:antialiased}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{touch-action:manipulation;background:#1c1c1b;color:var(--ink);font:400 16px/1.4 system-ui,-apple-system,'Segoe UI',sans-serif;min-height:100vh;display:grid;place-items:center;-webkit-font-smoothing:antialiased}
 .phone{width:min(390px,100vw);height:min(780px,100vh);background:var(--bg);border-radius:40px;overflow:hidden;position:relative;display:flex;flex-direction:column}
 /* a frame on a computer; the whole screen on anything held in a hand, clear of the notch and home bar */
 @media(max-width:600px),(pointer:coarse){html,body{overflow:hidden;overscroll-behavior:none;background:var(--bg)}

@@ -1,5 +1,5 @@
 /* Written by tools/precache.mjs. Do not edit. */
-const MINE = 'workout-app-', CACHE = MINE + '8b2d9c529c5f', FILES = [
+const MINE = 'workout-app-', CACHE = MINE + '122658afad6d', FILES = [
   "css/app.css",
   "icons/192.png",
   "icons/512.png",
